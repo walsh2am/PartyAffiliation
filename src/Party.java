@@ -42,7 +42,7 @@ public class Party {
             System.out.print("You get an Independent Man!");
         }
         else {
-            System.out.println("You didn't enter a valid party affiliation. Please try again.");
+            System.out.println("You chose other.");
             System.exit(0);
         }
     }
